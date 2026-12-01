@@ -87,3 +87,4 @@ class SourceRegistry:
 
 # Global registry singleton
 source_registry = SourceRegistry()
+

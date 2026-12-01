@@ -61,3 +61,4 @@ def test_gap_detector(populated_graph):
     assert len(gaps) >= 1
     assert any(g.entity_name == "Solar Inverter" for g in gaps)
     assert any(g.gap_type == "MISSING_SUBSYSTEM_STRUCTURE" for g in gaps)
+

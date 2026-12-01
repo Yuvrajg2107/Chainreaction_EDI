@@ -44,3 +44,4 @@ def test_heuristic_extraction():
     # Check mathematical model
     assert len(result.mathematical_models) >= 1
     assert "Fourier" in result.mathematical_models[0].model_name or "Shockley" in result.mathematical_models[0].model_name
+

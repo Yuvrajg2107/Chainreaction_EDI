@@ -91,3 +91,4 @@ def test_job_queue_execution():
     status = job_queue.get_job_status(job_id)
     assert status is not None
     assert status["status"] in ["RUNNING", "COMPLETED"]
+

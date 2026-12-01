@@ -135,3 +135,4 @@ class PersistentJobQueue:
 
 
 job_queue = PersistentJobQueue(max_workers=settings.MAX_WORKER_CONCURRENCY)
+

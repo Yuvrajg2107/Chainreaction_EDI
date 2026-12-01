@@ -123,3 +123,4 @@ class DocumentPipeline:
 
 
 document_pipeline = DocumentPipeline()
+

@@ -25,3 +25,4 @@ if (-not (Test-Path ".env")) {
 # 4. Launch Application
 Write-Host "`nStarting ChainReaction of Innovation Platform on http://127.0.0.1:8000 ..." -ForegroundColor Cyan
 python run.py
+

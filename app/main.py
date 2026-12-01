@@ -285,3 +285,4 @@ def serve_index():
     """Serve the single-page dashboard application."""
     index_file = WEB_DIR / "index.html"
     return FileResponse(index_file)
+

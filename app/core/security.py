@@ -67,3 +67,4 @@ def mask_secrets_in_text(text: str) -> str:
     if settings.GEMINI_API_KEY and len(settings.GEMINI_API_KEY) > 6:
         text = text.replace(settings.GEMINI_API_KEY, "[GEMINI_API_KEY_PROTECTED]")
     return text
+

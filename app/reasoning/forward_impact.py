@@ -105,3 +105,4 @@ class ForwardImpactEngine:
 
 
 forward_impact_engine = ForwardImpactEngine()
+

@@ -257,3 +257,4 @@ def run_discovery_and_extraction_job(
         db.commit()
 
     progress(100, f"Job finished. Successfully processed {processed_count} documents.")
+

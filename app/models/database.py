@@ -246,3 +246,4 @@ class AuditLogModel(Base):
     entity_id = Column(String(36), nullable=True)
     details_json = Column(Text, nullable=True)
     created_at = Column(DateTime, default=datetime.datetime.utcnow)
+

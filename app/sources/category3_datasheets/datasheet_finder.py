@@ -101,3 +101,4 @@ class ComponentDatasheetAdapter(BaseSourceAdapter):
                 return {"status": "ACTIVE" if resp.status_code in [200, 301, 302] else "DEGRADED", "code": resp.status_code}
         except Exception as e:
             return {"status": "OFFLINE", "error": str(e)}
+

@@ -317,3 +317,4 @@ class GeminiKnowledgeClient:
 
 
 gemini_client = GeminiKnowledgeClient()
+

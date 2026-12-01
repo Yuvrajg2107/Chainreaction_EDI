@@ -90,3 +90,4 @@ class BaseSourceAdapter(ABC):
     def check_health(self) -> Dict[str, Any]:
         """Test if the source is publicly reachable without credentials."""
         pass
+

@@ -24,3 +24,4 @@ def test_innovation_discovery():
     assert len(op.trade_offs) >= 1
     assert len(op.supporting_models) >= 1
     assert op.confidence > 0.0
+

@@ -183,3 +183,4 @@ class KnowledgeGraphManager:
 
 
 graph_manager = KnowledgeGraphManager()
+

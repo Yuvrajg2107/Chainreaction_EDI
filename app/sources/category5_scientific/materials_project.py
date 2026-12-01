@@ -99,3 +99,4 @@ class MaterialsProjectAdapter(BaseSourceAdapter):
 
     def check_health(self) -> Dict[str, Any]:
         return {"status": "ACTIVE", "cached_materials": len(self.KNOWN_ENGINEERING_MATERIALS)}
+
